@@ -1,5 +1,5 @@
 numpy
 opencv-python
-scipy
-RPi.GPIO
-pyserial
+pandas
+scikit-learn
+web3
